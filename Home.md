@@ -25,66 +25,13 @@ During configuration, you will see things in `<>`.
   * true
   * false
 
----
+## Creative a schematic
+1. Use `//wand` to get a wooden axe]
+2. Select a region that contains your build by left clicking and right clicking corners
+3. Use `//copy`
+4. Use `//schematic save My_Schematic_Name_01`
 
-## Configuration
-```yaml
-Brushes:
-  Example_Brush:
-    Material: <String>
-    Ignore_Air: <Boolean>
-    X: <Integer>
-    Y: <Integer>
-    Z: <Integer>
-    Rotate_X: <Integer>
-    Rotate_Y: <Integer>
-    Rotate_Z: <Integer>
-    Schematics:
-      - <String>
-    Scatter:
-      Enabled: <Boolean>
-      Min_Schematics: <Integer>
-      Max_Schematics: <Integer>
-      Space_Between_Schematics: <Double>
-      Range: <Double>
-      Ground:
-        Lock: <Boolean>
-        Ignore_Transparent_Blocks: <Boolean>
-        Bound: <Integer>
-```
-## Material: <String>
-The material of the brush. Materials should be all uppercase. See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The brushes material has no impact on the effectiveness of the brush, but I recommend keeping it as `"STICK"`
-
-## Ignore_Air: <Boolean>
-Whether or not to paste any air blocks the schematics contain. This is similar to using `//paste -a`.
-
-## X: <Integer>
-The x offset to paste the schematic. Negative values may be input.  
-
-## Y: <Integer>
-The y offset to paste the schematic. Negative values may be input.  
-
-## Z: <Integer>
-The z offset to paste the schematic. Negative values may be input.  
-
-## Rotate_X: <Integer>
-The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
-
-## Rotate_X: <Integer>
-The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
-
-## Rotate_Z: <Integer>
-The amount to rotate a given schematic about the z axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
-
-## Schematics: [<String>]
-The schematics to paste. Schematics should be located in your `Server > plugins > WorldEdit > schematics` folder. The names you put into the list should **not** end in `.schem`. This plugin adds it automatically for you.
-If multiple schematics are input, a random schematic from the list is chosen.  
-Any schematics that are not loaded correctly will warn you in console.  
-Examples:
-* `"OAK_TREE"`
-* `"My_house"`
-* `"example_schematic"`
-
+Now, just copy the "My_Schematic_Name_01", and paste it into the `config.yml` file under your brush's schematics.
 ---
 
 ## Commands
