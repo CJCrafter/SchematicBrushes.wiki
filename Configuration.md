@@ -1,0 +1,69 @@
+## Configuration
+```yaml
+Brushes:
+  Example_Brush:
+    Material: <String>
+    Ignore_Air: <Boolean>
+    X: <Integer>
+    Y: <Integer>
+    Z: <Integer>
+    Rotate_X: <Integer>
+    Rotate_Y: <Integer>
+    Rotate_Z: <Integer>
+    Schematics:
+      - <String>
+    Scatter:
+      Enabled: <Boolean>
+      Min_Schematics: <Integer>
+      Max_Schematics: <Integer>
+      Space_Between_Schematics: <Double>
+      Range: <Double>
+      Ground:
+        Lock: <Boolean>
+        Ignore_Transparent_Blocks: <Boolean>
+        Bound: <Integer>
+```
+## Material: <String>
+The material of the brush. Materials should be all uppercase. See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The brushes material has no impact on the effectiveness of the brush, but I recommend keeping it as `"STICK"`
+
+## Ignore_Air: <Boolean>
+Whether or not to paste any air blocks the schematics contain. This is similar to using `//paste -a`.
+
+## X: <Integer>
+The x offset to paste the schematic. Negative values may be input.  
+
+## Y: <Integer>
+The y offset to paste the schematic. Negative values may be input.  
+
+## Z: <Integer>
+The z offset to paste the schematic. Negative values may be input.  
+
+## Rotate_X: <Integer>
+The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
+
+## Rotate_X: <Integer>
+The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
+
+## Rotate_Z: <Integer>
+The amount to rotate a given schematic about the z axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
+
+## Schematics: [<String>]
+The schematics to paste. Schematics should be located in your `Server > plugins > WorldEdit > schematics` folder. The names you put into the list should **not** end in `.schem`. This plugin adds it automatically for you.
+If multiple schematics are input, a random schematic from the list is chosen.  
+Any schematics that are not loaded correctly will warn you in console.  
+Examples:
+* `"OAK_TREE"`
+* `"My_house"`
+* `"example_schematic"`
+
+## Scatter:
+Using scatter brushes allows you to paste multiple schematics at once in a radius.
+* `Enabled:` Whether or not to enable scatter
+* `Min_Schematics:` The *minimum* number of schematics to paste
+* `Max_Schematics:` The *maximum* number of schematics to paste
+* `Space_Between_Schematics:` The minimum amount of space between schematics needed to paste the schematics
+* `Range:` The size of the area to find random locations to put the schematics in
+* `Ground:` 
+  * `Lock:` Whether or not to "lock" schematics to the ground
+  * `Ignore_Transparent_Blocks:` Whether or not to count transparent blocks as ground
+  * `Bound:` The highest/lowest range to check for ground
