@@ -25,13 +25,14 @@ During configuration, you will see things in `<>`.
   * true
   * false
 
-## Creative a schematic
+## Creating a schematic
 1. Use `//wand` to get a wooden axe]
 2. Select a region that contains your build by left clicking and right clicking corners
 3. Use `//copy`
 4. Use `//schematic save My_Schematic_Name_01`
 
 Now, just copy the "My_Schematic_Name_01", and paste it into the `config.yml` file under your brush's schematics.
+
 ---
 
 ## Commands
