@@ -1,6 +1,6 @@
 ## Schematic Brushes Wiki
 * [Getting Started](https://github.com/CJCrafter/SchematicBrushes/wiki#getting-started)
-* [Configuration](https://github.com/CJCrafter/SchematicBrushes/wiki#configuration)
+* [Configuration](Configuration)
 * [Commands](https://github.com/CJCrafter/SchematicBrushes/wiki#commands)
 * [Permissions](https://github.com/CJCrafter/SchematicBrushes/wiki#permissions)
 
