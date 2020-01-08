@@ -20,7 +20,8 @@ Brushes:
       Range: <Double>
       Ground:
         Lock: <Boolean>
-        Ignore_Transparent_Blocks: <Boolean>
+        Ignore_Blocks:
+          - <String>
         Bound: <Integer>
 ```
 ## Material: <String>
@@ -65,5 +66,5 @@ Using scatter brushes allows you to paste multiple schematics at once in a radiu
 * `Range:` The size of the area to find random locations to put the schematics in
 * `Ground:` 
   * `Lock:` Whether or not to "lock" schematics to the ground
-  * `Ignore_Transparent_Blocks:` Whether or not to count transparent blocks as ground
+  * `Ignore_Blocks:` The blocks to ignore when finding ground. See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). See [Default Configuration](Default Configuration)
   * `Bound:` The highest/lowest range to check for ground
