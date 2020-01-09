@@ -12,6 +12,9 @@ Brushes:
     Rotate_Z: <Integer>
     Schematics:
       - <String>
+    Blocks_Whitelist: <Boolean>
+    Valid_Blocks:
+      - <String>
     Scatter:
       Enabled: <Boolean>
       Min_Schematics: <Integer>
@@ -56,6 +59,13 @@ Examples:
 * `"OAK_TREE"`
 * `"My_house"`
 * `"example_schematic"`
+
+## Blocks_Whitelist:
+Decides if the following list is a blacklist or whitelist.
+
+## Valid_Blocks:
+A list of materials that schematics can or cannot be pasted on. This is most effectively used with (Ground)[Configuration#Scatter]. See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+Examples are currently being written.
 
 ## Scatter:
 Using scatter brushes allows you to paste multiple schematics at once in a radius.
