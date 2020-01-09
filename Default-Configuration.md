@@ -49,9 +49,8 @@ Brushes:
     Rotate_Y: 0
     Rotate_Z: 0
 
-    # The different schematics that the brush should paint.
-    # Do NOT added ".schem" afterwards!
-    #
+    # You may add .schem afterwards if you would like. If your file ends
+    # in .schematic, you MUST put .schematic afterwards.
     # Pasted schematics are chosen randomly.
     Schematics:
       - Schematic1
@@ -79,6 +78,16 @@ Brushes:
       # can "fit" (based on the space between schematics).
       Range: 35.87
 
+      # If the randomly found location's block is on this list (with whitelist false), then the location is scrapped
+      # and it tries to find a new spot
+      #
+      # If the randomly found location's block is NOT on this list (with whitelist true), then the location is scrapped
+      # and it tries to find a new spot
+      Block_Whitelist: true
+      Valid_Blocks:
+        - GRASS_BLOCK
+        - DIRT
+
       Ground:
 
         # Whether or not to "lock" schematics to the ground.
@@ -90,7 +99,6 @@ Brushes:
         # Be careful to not make this list too long.
         Ignore_Blocks:
           - AIR
-          - WATER
           - GRASS
           - FERN
           - CAVE_AIR
