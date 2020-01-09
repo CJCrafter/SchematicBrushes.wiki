@@ -33,39 +33,54 @@ The material of the brush. Materials should be all uppercase. See the [Complete 
 ## Ignore_Air: <Boolean>
 Whether or not to paste any air blocks the schematics contain. This is similar to using `//paste -a`.
 
-## X: <Integer>
+## X:
 The x offset to paste the schematic. Negative values may be input.  
 
-## Y: <Integer>
+## Y: 
 The y offset to paste the schematic. Negative values may be input.  
 
-## Z: <Integer>
+## Z:
 The z offset to paste the schematic. Negative values may be input.  
 
-## Rotate_X: <Integer>
+## Rotate_X:
 The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
 
-## Rotate_X: <Integer>
+## Rotate_X: 
 The amount to rotate a given schematic about the x axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
 
-## Rotate_Z: <Integer>
+## Rotate_Z:
 The amount to rotate a given schematic about the z axis. `0` will result in no rotation. `-1` will result in random rotation. All Rotations should be in multiples of `90`  
 
-## Schematics: [<String>]
-The schematics to paste. Schematics should be located in your `Server > plugins > WorldEdit > schematics` folder. The names you put into the list should **not** end in `.schem`. This plugin adds it automatically for you.
-If multiple schematics are input, a random schematic from the list is chosen.  
-Any schematics that are not loaded correctly will warn you in console.  
+## Schematics: 
+The schematics to paste. Schematics should be located in your `Server > plugins > WorldEdit > schematics` folder. You should NOT enable per player schematics. I may add support for this upon request.
+If your schematics end in `.schematic` (Ex. `MyTree.schematic`, `TheHouse.schematic`), you should add `.schematic` to the end of the name. If you schematics end in `.schem` (Ex. `MyTree.schem`, `TheHouse.schem`), you don't have to add anything. (You may add `.schem` if you would like)
+
 Examples:
 * `"OAK_TREE"`
 * `"My_house"`
-* `"example_schematic"`
+* `"example_schematic.schematic"`
 
 ## Blocks_Whitelist:
-Decides if the following list is a blacklist or whitelist.
+Decides if the [following list](https://github.com/CJCrafter/SchematicBrushes/wiki/Configuration#valid_blocks) is a blacklist or whitelist.
 
-## Valid_Blocks:
-A list of materials that schematics can or cannot be pasted on. This is most effectively used with (Ground)[Configuration#Scatter]. See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
-Examples are currently being written.
+## Valid_Blocks: 
+A list of materials that schematics can or cannot be pasted on. This is most effectively used with [Scatter Ground Feature](https://github.com/CJCrafter/SchematicBrushes/wiki/Configuration#scatter). See the [Complete List of Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+```yaml
+      Block_Whitelist: true
+      Valid_Blocks:
+        - GRASS_BLOCK
+        - DIRT
+```
+Allows schematics to be pasted **exclusively** on grass blocks and dirt blocks.
+```yaml
+      Block_Whitelist: false
+      Valid_Blocks:
+        - BEDROCK
+        - WATER
+        - STONE
+```
+Allows schematics to be pasted on **everything except** bedrock, water, and stone. 
+Only allows schematics to be pasted on grass blocks and dirt blocks.
 
 ## Scatter:
 Using scatter brushes allows you to paste multiple schematics at once in a radius.
