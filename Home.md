@@ -7,7 +7,7 @@
 ---
 
 ## Getting Started
-This plugin REQUIRES [WorldEdit](https://dev.bukkit.org/projects/worldedit). This plugin should benifit from [FAWE](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/).  
+This plugin REQUIRES [WorldEdit](https://dev.bukkit.org/projects/worldedit). This plugin should benefit from [FAWE](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/).  
 During configuration, you will see things in `<>`. 
 * `Double`: A number with a decimal
   * 0.0
